@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e75b6&height=200&section=header&text=Shashank%20Kumar&fontSize=48&fontColor=ffffff" alt="Shashank Kumar banner" width="100%" />
-</div>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e75b6&height=200&section=header&text=Hi%2C%20I%27m%20Shashank&fontSize=48&fontColor=ffffff" alt="Hi, I'm Shashank" width="100%" />
 
-<div align="center">
   <h3>Java & Spring Boot Backend Developer | Machine Learning, Deep Learning & DSA</h3>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+scalable+backend+systems;Turning+data+into+end-to-end+ML+and+NLP+apps;400%2B+DSA+problems+solved;Always+learning%2C+always+shipping" alt="Typing tagline" />
 </div>
