@@ -94,9 +94,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎵 <a href="https://github.com/Shashank-B18/Spotify-VIBE-MATCH">Spotify-VIBE-MATCH</a></h3>
-      <p>Hybrid music recommendation engine across <b>81k+ tracks</b> with ~5ms cosine retrieval.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <h3>🎬 <a href="https://github.com/Shashank-B18/movie-recommendation-system">NextWatch – Movie Recommendation System</a></h3>
+      <p>Full-stack movie recommender powered by <b>FastAPI</b>, <b>TF-IDF</b> similarity, and TMDB API with a streaming-style UI. <a href="https://movie-recommendation-systemx.streamlit.app"><b>Live Demo ↗</b></a></p>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
       <img src="https://img.shields.io/badge/TF--IDF-0e75b6?style=flat-square" />
     </td>
@@ -110,18 +110,18 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/Shashank-B18/Spotify-VIBE-MATCH">Spotify-VIBE-MATCH</a></h3>
+      <p>Hybrid music recommendation engine across <b>81k+ tracks</b> with ~5ms cosine retrieval. <a href="https://spotify-vibematch.streamlit.app/"><b>Live Demo ↗</b></a></p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <img src="https://img.shields.io/badge/TF--IDF-0e75b6?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
       <h3>❤️ <a href="https://github.com/Shashank-B18/Heart-Disease-Predictor">Heart-Disease-Predictor</a></h3>
       <p>Interactive <b>KNN-based</b> heart disease risk prediction web app.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>😊 <a href="https://github.com/Shashank-B18/EMOTION_LENS">EMOTION_LENS</a></h3>
-      <p>Sentiment and emotion analysis application using NLP and ML.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/NLP-8A2BE2?style=flat-square" />
-      <img src="https://img.shields.io/badge/ML-0e75b6?style=flat-square" />
     </td>
   </tr>
 </table>
