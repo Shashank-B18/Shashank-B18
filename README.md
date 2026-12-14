@@ -124,6 +124,21 @@
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
     </td>
   </tr>
+  <tr>
+  <td width="50%" valign="top">
+    <h3>🧠 <a href="https://github.com/Shashank-B18/Moodline">MoodLine – Emotion Detection using Deep Learning</a></h3>
+    <p>
+      Deep learning-based emotion detection application powered by a <b>BiGRU (Bidirectional GRU)</b> model, FastAPI, and TensorFlow. Predicts six emotions from text with confidence scores and probability breakdown visualizations.
+      <a href="https://moodline-4.onrender.com"><b>Live Demo ↗</b></a>
+    </p>
+    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+    <img src="https://img.shields.io/badge/Deep%20Learning-6A1B9A?style=flat-square" />
+    <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
+  </td>
+  <td width="50%" valign="top">
+  </td>
+</tr>
 </table>
 
 ---
