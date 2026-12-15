@@ -94,12 +94,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🌷 <a href="https://github.com/Shashank-B18/Study-with-fun-Ai">Tulipfy AI – Adaptive Study &amp; Fun Chatbot</a></h3>
+      <p>Multi-persona conversational AI powered by <b>LangChain</b>, real-time <b>Gemini &amp; Groq</b> model switching, and automated educational diagram retrieval. <a href="https://tulipfyai.streamlit.app/"><b>Live Demo ↗</b></a></p>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/Shashank-B18/movie-recommendation-system">NextWatch – Movie Recommendation System</a></h3>
       <p>Full-stack movie recommender powered by <b>FastAPI</b>, <b>TF-IDF</b> similarity, and TMDB API with a streaming-style UI. <a href="https://movie-recommendation-systemx.streamlit.app"><b>Live Demo ↗</b></a></p>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
       <img src="https://img.shields.io/badge/TF--IDF-0e75b6?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🔗 <a href="https://github.com/Shashank-B18/System-Design-URL-Shortner">URL Shortener (System Design)</a></h3>
       <p>Containerized URL shortener using <b>Base62 encoding</b> and a DAO architecture.</p>
@@ -107,8 +117,6 @@
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🎵 <a href="https://github.com/Shashank-B18/Spotify-VIBE-MATCH">Spotify-VIBE-MATCH</a></h3>
       <p>Hybrid music recommendation engine across <b>81k+ tracks</b> with ~5ms cosine retrieval. <a href="https://spotify-vibematch.streamlit.app/"><b>Live Demo ↗</b></a></p>
@@ -116,6 +124,8 @@
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
       <img src="https://img.shields.io/badge/TF--IDF-0e75b6?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>❤️ <a href="https://github.com/Shashank-B18/Heart-Disease-Predictor">Heart-Disease-Predictor</a></h3>
       <p>Interactive <b>KNN-based</b> heart disease risk prediction web app.</p>
@@ -123,25 +133,19 @@
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
     </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Shashank-B18/Moodline">MoodLine – Emotion Detection using Deep Learning</a></h3>
+      <p>
+        Deep learning-based emotion detection application powered by a <b>BiGRU (Bidirectional GRU)</b> model, FastAPI, and TensorFlow. Predicts six emotions from text with confidence scores and probability breakdown visualizations.
+        <a href="https://moodline-4.onrender.com"><b>Live Demo ↗</b></a>
+      </p>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Deep%20Learning-6A1B9A?style=flat-square" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
+    </td>
   </tr>
-  <tr>
-  <td width="50%" valign="top">
-    <h3>🧠 <a href="https://github.com/Shashank-B18/Moodline">MoodLine – Emotion Detection using Deep Learning</a></h3>
-    <p>
-      Deep learning-based emotion detection application powered by a <b>BiGRU (Bidirectional GRU)</b> model, FastAPI, and TensorFlow. Predicts six emotions from text with confidence scores and probability breakdown visualizations.
-      <a href="https://moodline-4.onrender.com"><b>Live Demo ↗</b></a>
-    </p>
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-    <img src="https://img.shields.io/badge/Deep%20Learning-6A1B9A?style=flat-square" />
-    <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
-  </td>
-  <td width="50%" valign="top">
-  </td>
-</tr>
 </table>
-
----
 
 ## 🏆 Coding Profiles
 
