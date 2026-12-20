@@ -1,27 +1,32 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e75b6&height=200&section=header&text=Hi%2C%20I%27m%20Shashank&fontSize=48&fontColor=ffffff" alt="Hi, I'm Shashank" width="100%" />
 
-  <h3>Java & Spring Boot Backend Developer | Machine Learning, Deep Learning & DSA</h3>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+scalable+backend+systems;Turning+data+into+end-to-end+ML+and+NLP+apps;400%2B+DSA+problems+solved;Always+learning%2C+always+shipping" alt="Typing tagline" />
+  <h3>Java &amp; Spring Boot Backend | Generative AI &amp; AI Agents | ML, DL &amp; DSA</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+scalable+Java+%26+Spring+Boot+backends;Shipping+GenAI+%26+tool-calling+AI+agents;End-to-end+ML%2C+DL+%26+NLP+applications;400%2B+DSA+problems+on+LeetCode+%26+GFG" alt="Typing tagline" />
 </div>
 
 <br/>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Shashank-B18&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-1f6feb?style=for-the-badge" alt="B.Tech CSE" />
+  <img src="https://img.shields.io/badge/B.Tech_CSE-2027-1f6feb?style=for-the-badge" alt="B.Tech CSE 2027" />
+  <a href="https://leetcode.com/u/ShashankB18/">
+    <img src="https://img.shields.io/badge/LeetCode-400%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 400+ Solved" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to-SDE_%26_AI--ML_Roles-009688?style=for-the-badge" alt="Open to SDE and AI-ML Roles" />
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-> B.Tech Computer Science student building **scalable backend systems** and **end-to-end ML/NLP applications**.
+> B.Tech Computer Science student (2027) building **scalable backend systems**, **tool-calling AI agents**, and **end-to-end ML/NLP applications**.
 
 | | |
 | :-- | :-- |
-| ⚙️ **Backend & System Design** | Java · Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · MySQL · Redis · Docker |
-| 🤖 **AI & ML** | Classical ML · NLP (NLTK, TF-IDF) · Deep Learning (ANN, CNN, RNN, LSTM, GRU, Transformers) with TensorFlow & Keras |
+| ⚙️ **Backend & System Design** | Java · Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · FastAPI · MySQL · Redis · Docker |
+| ✨ **GenAI & AI Agents** | LangChain · Gemini API · Groq · Tool-Calling Agents · Edge TTS · Tavily · Streamlit |
+| 🤖 **ML, DL & NLP** | Classical ML (Scikit-learn) · NLP (NLTK, TF-IDF) · Deep Learning (ANN, CNN, RNN, LSTM, GRU/BiGRU, Transformers) with TensorFlow & Keras |
 | 🧠 **Problem Solving** | **400+ DSA problems** solved across LeetCode & GeeksforGeeks |
 
 ---
@@ -43,8 +48,20 @@
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
+
+<br/>
+
+<h3 align="center">✨ GenAI & AI Agents</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tavily-0284C7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Edge%20TTS-0078D4?style=for-the-badge" />
 </p>
 
 <br/>
@@ -72,23 +89,25 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" />
   <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
 <details>
 <summary><b>📚 Full list of core competencies</b></summary>
 <br/>
 
-- **Java / Spring & Tools:** Spring Boot, Spring MVC, Spring Security, Spring REST, Spring Data JPA, Hibernate ORM, JDBC, Servlets, JSP, Apache Tomcat, JUnit, Maven, Docker, Postman
+- **Backend & APIs:** Spring Boot, Spring MVC, Spring Security, Spring REST, Spring Data JPA, Hibernate ORM, JDBC, Servlets, JSP, FastAPI, REST APIs
+- **GenAI & AI Agents:** LangChain, Gemini API, Groq, Tool-Calling Agents, Human-in-the-Loop (HITL) Approval, Tavily Search, Edge TTS, Web Audio API
 - **Data Science & ML:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Streamlit, EDA, Feature Engineering, Cross-Validation, Hyperparameter Tuning, Ensemble Methods
-- **Deep Learning:** ANN, CNN, RNN, LSTM, GRU, Transformers (Multi-Head Attention), TensorFlow, Keras
-- **NLP:** Text Preprocessing (NLTK), Bag of Words, TF-IDF, Text Classification, Sequence Modeling
+- **Deep Learning:** ANN, CNN, RNN, LSTM, GRU / BiGRU, Transformers (Multi-Head Attention), TensorFlow, Keras
+- **NLP:** Text Preprocessing (NLTK), Bag of Words, TF-IDF, Cosine Similarity, Text Classification, Sequence Modeling
 - **DSA:** Trees, Graphs, Hashing, Dynamic Programming, Backtracking, Greedy, Sliding Window
 - **System Design & Core CS:** Object-Oriented Design, Design Patterns, Caching, Load Balancing, Database Design, OOP, DBMS, Computer Networks, Operating Systems
+- **DevOps & Tools:** Docker, Git, GitHub, Apache Tomcat, JUnit, Maven, Postman, Render, Streamlit Community Cloud
 
 </details>
 
 ---
-
 ## 🚀 Featured Projects
 
 <table>
